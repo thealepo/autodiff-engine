@@ -2,7 +2,7 @@
 
 This project was a deep dive into the mechanics of autodiff engines, which powers modern deep learning frameworks like PyTorch and TensorFlow.
 
-Big thank you to Gabriel Lucchesi and David Ulloa for teaching these concepts and mentoring this project.
+Big thank you to Gabriel Lucchesi and David Ulloa for teaching these concepts and mentoring this project!
 
 ## Key Concepts
 * **Gradient Descent:** Optimization algorithm used to train models.
